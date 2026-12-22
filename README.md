@@ -1,6 +1,6 @@
 # Reel Performance Analysis
 
-I analysed 30 of my own Instagram reels in Python to see what affects views.
+I analysed 29 of my own Instagram reels in Python to see what affects views.
 
 ## Findings
 - Length showed no clear effect on views.
